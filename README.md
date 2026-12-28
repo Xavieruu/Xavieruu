@@ -1,4 +1,4 @@
-![Xavier Maitim — Web & mobile developer](./banner.png)
+![Xavier](./banner.png)
 
 <h2 align="center">About me</h2>
 
