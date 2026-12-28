@@ -7,9 +7,9 @@
 <td width="25%" align="center" valign="middle">
 <img src="./assets/avatar.png" width="144" alt="Xavier's avatar">
 </td>
-<td align="center" valign="middle">
-<p align="center">I'm Xavier, an IT student at NU Manila with a focus on building things. My coursework covers databases, web development and networking, and I usually take the developer role in group projects, turning ideas into working web and mobile apps.</p>
-<p align="center">My interests tie back to tech too. I follow League of Legends esports closely and like building fan-facing tools around the scene. I also enjoy video editing and short-form content, where I'm interested in creating workflows that can scale. Even road cycling fits in, since it's my break from the screen before getting back to code.</p>
+<td align="justify" valign="middle">
+<p align="justify">&emsp;&emsp;I'm Xavier, an IT student at NU Manila with a focus on building things. My coursework covers databases, web development and networking, and I usually take the developer role in group projects, turning ideas into working web and mobile apps.</p>
+<p align="justify">&emsp;&emsp;My interests tie back to tech too. I follow League of Legends esports closely and like building fan-facing tools around the scene. I also enjoy video editing and short-form content, where I'm interested in creating workflows that can scale. Even road cycling fits in, since it's my break from the screen before getting back to code.</p>
 </td>
 </tr>
 </table>
