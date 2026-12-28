@@ -1,11 +1,19 @@
 ![Xavier Maitim — Web & mobile developer](./banner.png)
 
-<img align="left" src="https://avatars.githubusercontent.com/Xavieruu?s=160" width="84" height="84" alt="Xavier's GitHub avatar">
+<h2 align="center">About me</h2>
 
-**Hi, I'm Xavier Maitim.**<br>
-I study IT at National University Manila and build web and mobile apps with React, TypeScript, and Flutter. My projects help people save together, check in at the gym, and practice reading.
-
-<br clear="left">
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+<img src="./assets/avatar.png" width="144" alt="Xavier's avatar">
+</td>
+<td valign="middle">
+<p><strong>Hi, I'm Xavier Maitim.</strong></p>
+<p>I'm an IT student at National University Manila. I build web and mobile apps with React, TypeScript, and Flutter.</p>
+<p>My projects help people save together, check in at the gym, and practice reading.</p>
+</td>
+</tr>
+</table>
 
 ### Tech stack
 
