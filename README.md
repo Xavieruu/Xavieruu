@@ -29,8 +29,15 @@
 
 <h2 align="center">Currently Working On</h2>
 
-- **[Hulog](https://github.com/Xavieruu/hulog)** · Testing how offline deposits sync between the mobile and web apps.
-- **[GymTara](https://github.com/Xavieruu/GymTara)** · Making sure a QR scan followed by an NFC tap counts as one check-in.
+<p align="center">
+  <strong><a href="https://github.com/Xavieruu/hulog">Hulog</a></strong><br>
+  Testing offline deposit syncing across web and mobile.
+</p>
+
+<p align="center">
+  <strong><a href="https://github.com/Xavieruu/GymTara">GymTara</a></strong><br>
+  Preventing duplicate check-ins when a QR scan is followed by an NFC tap.
+</p>
 
 <h2 align="center">How to Reach Me</h2>
 
