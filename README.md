@@ -12,10 +12,6 @@ I study IT at National University Manila and build web and mobile apps with Reac
 
 ### Featured work
 
-[![GymTara — NFC check-ins for gym members and staff](./assets/gymtara.png)](https://github.com/Xavieruu/GymTara)
-
-[![Hulog — Personal and shared savings goals](./assets/hulog.png)](https://github.com/Xavieruu/hulog)
-
-[![ReadWell — Guided reading practice for students](./assets/readwell.png)](https://github.com/Xavieruu/readwell)
+<p align="center"><a href="https://github.com/Xavieruu/GymTara"><img src="./assets/gymtara-tile.png" width="32%" alt="GymTara"></a> <a href="https://github.com/Xavieruu/hulog"><img src="./assets/hulog-tile.png" width="32%" alt="Hulog"></a> <a href="https://github.com/Xavieruu/readwell"><img src="./assets/readwell-tile.png" width="32%" alt="ReadWell"></a></p>
 
 [View my portfolio ↗](https://xavieru.vercel.app/)
