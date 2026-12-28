@@ -1,6 +1,11 @@
 ![Xavier Maitim — Web & mobile developer](./banner.png)
 
-I study IT at National University Manila and build web and mobile apps with React, Flutter, and TypeScript.
+<img align="left" src="https://avatars.githubusercontent.com/Xavieruu?s=160" width="84" height="84" alt="Xavier's GitHub avatar">
+
+**Hi, I'm Xavier Maitim.**<br>
+I study IT at National University Manila and build web and mobile apps with React, TypeScript, and Flutter. My projects help people save together, check in at the gym, and practice reading.
+
+<br clear="left">
 
 ### Tech stack
 
@@ -21,4 +26,4 @@ I study IT at National University Manila and build web and mobile apps with Reac
 
 ### How to Reach Me
 
-[Email me](mailto:maitimashton@gmail.com) · [View my portfolio ↗](https://xavieru.vercel.app/)
+<a href="mailto:maitimashton@gmail.com"><img src="./assets/email.svg" width="132" alt="Email"></a> <a href="https://xavieru.vercel.app/"><img src="./assets/portfolio.svg" width="132" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/xavier-ashton/"><img src="./assets/linkedin.svg" width="132" alt="LinkedIn"></a>
